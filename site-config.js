@@ -8,7 +8,7 @@
  *   downloadUrl: "https://github.com/YOUR-NAME/YOUR-REPO/releases/download/v1.1.1/AetherSetup.exe"
  */
 window.AETHER_SITE_CONFIG = Object.freeze({
-  downloadUrl: "./AetherSetup.exe",
+  downloadUrl: "https://github.com/YoussefMohamed108/aether/releases/tag/aether/AetherSetup.exe",
   version: "1.1.1",
   installerSize: "150 MB",
   installerSha256: "AD8B1A4A0FECAAFD017758D7EBEF4DEE69AB06124F2421751AF79A7AD23986F6",
