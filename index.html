@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#060810">
+  <meta name="description" content="Aether is a local-first AI desktop assistant for Windows with voice control, flexible model routing, privacy controls, and everyday automation.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aether — Local-first AI assistant">
+  <meta property="og:description" content="Choose local Ollama models, Gemini, or OpenAI. Automate your desktop while keeping control of permissions and privacy.">
+  <meta property="og:image" content="/assets/aether-thumbnail.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Aether — Local-first AI assistant for Windows</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site-config.js"></script>
+  <script src="site.js" defer></script>
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Aether home">
+        <img src="assets/aether-taskbar.png" alt="" width="42" height="42">
+        <span>AETHER</span>
+      </a>
+      <div class="nav-links" aria-label="Page sections">
+        <a href="#features">Features</a>
+        <a href="#models">Models</a>
+        <a href="#setup">Setup</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#help">Help</a>
+      </div>
+      <a class="button button-small button-outline nav-download" href="./AetherSetup.exe" data-download-link>
+        Download
+      </a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" id="top">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> Local-first desktop AI</div>
+        <h1>Your desktop,<br><span>orchestrated.</span></h1>
+        <p class="hero-lede">
+          Aether brings voice, automation, app control, routines, and AI into one Windows assistant—while letting you choose exactly where the intelligence runs.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="./AetherSetup.exe" data-download-link>
+            <span>Download for Windows</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+          <a class="button button-ghost" href="#setup">Read the setup guide</a>
+        </div>
+        <div class="release-line" aria-label="Release details">
+          <span>Version <b data-version>1.1.1</b></span>
+          <span>Windows 10/11</span>
+          <span>64-bit</span>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-label="Aether brand preview">
+        <div class="orbit orbit-one" aria-hidden="true"></div>
+        <div class="orbit orbit-two" aria-hidden="true"></div>
+        <div class="hero-card">
+          <img src="assets/aether-logo.png" alt="Aether logo" width="1254" height="1254">
+          <div class="signal-card signal-top">
+            <span class="signal-icon cyan" aria-hidden="true"></span>
+            <span><b>VOICE READY</b><small>Push-to-talk or wake word</small></span>
+          </div>
+          <div class="signal-card signal-bottom">
+            <span class="signal-icon violet" aria-hidden="true"></span>
+            <span><b>YOUR MODEL</b><small>Local · Gemini · OpenAI</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Aether highlights">
+      <div class="shell trust-grid">
+        <div><b>LOCAL-FIRST</b><span>Keep compatible tasks on your PC</span></div>
+        <div><b>MODEL-FLEXIBLE</b><span>Route each tool your way</span></div>
+        <div><b>PERMISSION-AWARE</b><span>Control what automation may do</span></div>
+        <div><b>TRAY-READY</b><span>Available without a full window</span></div>
+      </div>
+    </section>
+
+    <section class="section shell" id="features">
+      <div class="section-heading reveal">
+        <div class="eyebrow">Built for daily use</div>
+        <h2>One assistant. Your whole workflow.</h2>
+        <p>Aether stays useful after the novelty wears off: capture ideas, control apps, run routines, and get the information you care about.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card feature-wide reveal">
+          <div class="feature-number">01</div>
+          <div>
+            <h3>Voice that follows you</h3>
+            <p>Use push-to-talk, an optional wake word, or the compact tray widget. Aether coordinates listening and speaking so your assistant is ready without occupying the screen.</p>
+            <ul class="tag-list" aria-label="Voice features">
+              <li>Mic threshold preview</li>
+              <li>Interrupt controls</li>
+              <li>Offline Piper voices</li>
+            </ul>
+          </div>
+          <div class="voice-demo" aria-hidden="true">
+            <i style="--h:32%"></i><i style="--h:66%"></i><i style="--h:92%"></i><i style="--h:48%"></i><i style="--h:76%"></i><i style="--h:38%"></i><i style="--h:84%"></i><i style="--h:54%"></i><i style="--h:25%"></i>
+          </div>
+        </article>
+
+        <article class="feature-card reveal">
+          <div class="feature-number">02</div>
+          <h3>Everyday automation</h3>
+          <p>Open apps and sites, manage volume, create reminders, organize routines, and control common desktop actions from one conversation.</p>
+        </article>
+
+        <article class="feature-card reveal">
+          <div class="feature-number">03</div>
+          <h3>Proactive briefings</h3>
+          <p>Build a daily overview around your schedule and game updates from Steam or Epic, with controls for what Aether may surface.</p>
+        </article>
+
+        <article class="feature-card reveal">
+          <div class="feature-number">04</div>
+          <h3>Context on your terms</h3>
+          <p>Optional app activity can personalize suggestions. Collection is off by default, visible to you, and governed by retention controls.</p>
+        </article>
+
+        <article class="feature-card reveal">
+          <div class="feature-number">05</div>
+          <h3>Focused local services</h3>
+          <p>Use screen vision, file and folder tools, web helpers, and media utilities through a permission layer designed for desktop actions.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section model-section" id="models">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <div class="eyebrow">Model routing</div>
+          <h2>Choose the brain for every job.</h2>
+          <p>Start with one preferred provider, then customize individual tools. If a tool has no override, it follows your preferred route.</p>
+        </div>
+
+        <div class="model-grid">
+          <article class="model-card local reveal">
+            <div class="model-top"><span>LOCAL</span><b>Ollama</b></div>
+            <p>Run supported models on your own computer. Aether discovers the Ollama models you already downloaded, so you can assign different local models to different tools.</p>
+            <ul class="check-list">
+              <li>No cloud model API key required</li>
+              <li>Local model choices are discoverable</li>
+              <li>Hardware needs depend on the model</li>
+            </ul>
+          </article>
+
+          <article class="model-card gemini reveal">
+            <div class="model-top"><span>CLOUD</span><b>Gemini</b></div>
+            <p>Bring your own Google Gemini API key. Browse the models available to that key and use cloud capabilities when they suit the task.</p>
+            <ul class="check-list">
+              <li>Your own API account and limits</li>
+              <li>Searchable model discovery</li>
+              <li>Optional fallback route</li>
+            </ul>
+          </article>
+
+          <article class="model-card openai reveal">
+            <div class="model-top"><span>CLOUD</span><b>OpenAI</b></div>
+            <p>Use an OpenAI API key as your preferred AI route or as a per-tool choice. API billing is separate from a ChatGPT subscription.</p>
+            <ul class="check-list">
+              <li>Bring your own API key</li>
+              <li>Per-tool model overrides</li>
+              <li>Optional fallback route</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="notice reveal">
+          <b>Good to know</b>
+          <p>Cloud providers receive the information required for the feature you invoke. Aether’s current voice transcription uses Google’s online speech recognition, even when your AI response model runs locally.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="setup">
+      <div class="section-heading reveal">
+        <div class="eyebrow">Start here</div>
+        <h2>From download to first command.</h2>
+        <p>The guided first-run setup explains the important choices. Use this checklist if you want to prepare before installing.</p>
+      </div>
+
+      <div class="steps">
+        <article class="step reveal">
+          <span class="step-index">01</span>
+          <div>
+            <h3>Download and verify</h3>
+            <p>Download <code>AetherSetup.exe</code>. For extra assurance, compare its SHA-256 fingerprint with the verified value below.</p>
+          </div>
+        </article>
+        <article class="step reveal">
+          <span class="step-index">02</span>
+          <div>
+            <h3>Run the installer</h3>
+            <p>Windows may show an “unrecognized app” warning because this independent build is not code-signed. Continue only when the file came from this official page and its hash matches.</p>
+          </div>
+        </article>
+        <article class="step reveal">
+          <span class="step-index">03</span>
+          <div>
+            <h3>Pick one primary AI route</h3>
+            <p>Choose local Ollama, Gemini, or OpenAI during onboarding. Cloud choices require your own API key. You can add fallbacks and per-tool models later.</p>
+          </div>
+        </article>
+        <article class="step reveal">
+          <span class="step-index">04</span>
+          <div>
+            <h3>Tune voice and shortcuts</h3>
+            <p>Check the microphone level preview, choose a voice, and set global shortcuts. Press <kbd>F11</kbd> or <kbd>Esc</kbd> to leave full screen.</p>
+          </div>
+        </article>
+        <article class="step reveal">
+          <span class="step-index">05</span>
+          <div>
+            <h3>Review privacy and permissions</h3>
+            <p>Choose whether Aether remains in the system tray, which tools or sites are trusted, and whether optional activity personalization is enabled.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="hash-card reveal" id="verify">
+        <div>
+          <span class="mini-label">CURRENT INSTALLER · SHA-256</span>
+          <code data-installer-hash>AD8B1A4A0FECAAFD017758D7EBEF4DEE69AB06124F2421751AF79A7AD23986F6</code>
+        </div>
+        <button class="copy-button" type="button" data-copy-hash>Copy hash</button>
+      </div>
+
+      <details class="verify-help reveal">
+        <summary>How do I verify the installer in Windows?</summary>
+        <div class="details-body">
+          <p>Open PowerShell in the folder containing the installer and run:</p>
+          <pre><code>Get-FileHash .\AetherSetup.exe -Algorithm SHA256</code></pre>
+          <p>The value in the <strong>Hash</strong> column must exactly match the fingerprint above. If it does not, do not run the file.</p>
+        </div>
+      </details>
+    </section>
+
+    <section class="section voice-section" id="voice-guide">
+      <div class="shell voice-layout">
+        <div class="section-heading reveal">
+          <div class="eyebrow">Optional offline speech</div>
+          <h2>Give Aether a Piper voice.</h2>
+          <p>Windows’ built-in voice may not work reliably on every system. Piper provides higher-quality offline text-to-speech after you add a compatible voice pair.</p>
+          <a class="text-link" href="https://huggingface.co/rhasspy/piper-voices/tree/v1.0.0" target="_blank" rel="noopener noreferrer">Browse official Piper voices <span aria-hidden="true">↗</span></a>
+        </div>
+        <ol class="voice-steps reveal">
+          <li><b>Choose a language and voice</b><span>Open a voice folder, then choose a quality such as medium or high.</span></li>
+          <li><b>Download both matching files</b><span>You need the voice <code>.onnx</code> file and its matching <code>.onnx.json</code> configuration.</span></li>
+          <li><b>Keep the pair together</b><span>Save both files in the same folder without renaming either one.</span></li>
+          <li><b>Select the ONNX file</b><span>In Aether’s Voice settings, browse to the downloaded <code>.onnx</code> model and test it.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section shell" id="privacy">
+      <div class="privacy-layout">
+        <div class="section-heading reveal">
+          <div class="eyebrow">Privacy and control</div>
+          <h2>Automation should never feel invisible.</h2>
+          <p>Aether separates convenience from consent. You decide which features run, which data may leave your computer, and how much local history is retained.</p>
+          <a class="text-link" href="PRIVACY_POLICY_AND_TERMS.txt" target="_blank">Read the full privacy notice and terms <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="privacy-grid reveal">
+          <article><span>OFF BY DEFAULT</span><h3>Activity personalization</h3><p>App-use tracking starts disabled. App-only and detailed modes are optional, locally reviewable, and removable.</p></article>
+          <article><span>HIGH-RISK GUARDRAILS</span><h3>Permission boundaries</h3><p>Trusted mode can reduce routine prompts, while destructive or sensitive actions still require confirmation.</p></article>
+          <article><span>YOUR RETENTION</span><h3>Local history controls</h3><p>Retention is how long local activity records stay before deletion. You can pause, inspect, export, or erase them.</p></article>
+          <article><span>VISIBLE CLOUD USE</span><h3>Provider disclosure</h3><p>Gemini, OpenAI, web services, and online transcription receive only the data needed for the feature you choose.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section system-section">
+      <div class="shell system-layout">
+        <div class="section-heading reveal">
+          <div class="eyebrow">Before installing</div>
+          <h2>System requirements.</h2>
+        </div>
+        <div class="requirements reveal">
+          <div><span>Operating system</span><b>Windows 10 or 11 · 64-bit</b></div>
+          <div><span>Interface</span><b>Microsoft Edge WebView2</b><small>The installer can help install it if missing.</small></div>
+          <div><span>Voice features</span><b>Working microphone + internet for transcription</b></div>
+          <div><span>Local AI</span><b>Ollama + enough RAM/VRAM for your chosen model</b><small>Model downloads can use several gigabytes.</small></div>
+          <div><span>Cloud AI</span><b>Gemini or OpenAI API key</b><small>Provider limits or billing may apply.</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="help">
+      <div class="section-heading reveal">
+        <div class="eyebrow">Help center</div>
+        <h2>Common questions, clear answers.</h2>
+      </div>
+
+      <div class="faq reveal">
+        <details>
+          <summary>Does Aether require an internet connection?</summary>
+          <div class="details-body"><p>Not for every task. Ollama responses and Piper speech can run locally, but web features, cloud AI, game services, and the current Google-based voice transcription require internet access.</p></div>
+        </details>
+        <details>
+          <summary>Is a ChatGPT subscription enough for OpenAI mode?</summary>
+          <div class="details-body"><p>No. Aether uses an OpenAI API key. API access and billing are managed separately from a ChatGPT subscription.</p></div>
+        </details>
+        <details>
+          <summary>Why does Windows warn me about the installer?</summary>
+          <div class="details-body"><p>The current independent release is not code-signed, so Microsoft Defender SmartScreen may identify its publisher as unknown. Download only from this page and verify the SHA-256 fingerprint before continuing.</p></div>
+        </details>
+        <details>
+          <summary>How do I leave full screen?</summary>
+          <div class="details-body"><p>Press <kbd>F11</kbd> to toggle full screen or <kbd>Esc</kbd> to leave it. Aether opens full screen initially but does not lock you there.</p></div>
+        </details>
+        <details>
+          <summary>Can Aether stay available after I close the window?</summary>
+          <div class="details-body"><p>Yes. Enable “Keep running in background” to minimize Aether to the system tray. Global push-to-talk and permission shortcuts can continue to work while the main window is hidden.</p></div>
+        </details>
+        <details>
+          <summary>Where should I report a problem?</summary>
+          <div class="details-body"><p>Email <a data-support-email href="mailto:youssef.mohamed108@msa.edu.eg">youssef.mohamed108@msa.edu.eg</a> or open an issue through the project’s <a data-github-link href="https://github.com/YoussefMohamed108" target="_blank" rel="noopener noreferrer">GitHub profile</a>. Include what you were doing, the error text, and the Aether version.</p></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="download-section">
+      <div class="shell download-layout reveal">
+        <div>
+          <div class="eyebrow">Ready when you are</div>
+          <h2>Make your desktop feel like yours again.</h2>
+          <p>Download Aether <span data-version>1.1.1</span> for Windows. Review the installer agreement, choose your model route, and make every permission decision your own.</p>
+        </div>
+        <div class="download-actions">
+          <a class="button button-primary button-large" href="./AetherSetup.exe" data-download-link>Download AetherSetup.exe <span aria-hidden="true">↓</span></a>
+          <span>Installer size: approximately <span data-file-size>150 MB</span></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div class="footer-brand">
+        <img src="assets/aether-taskbar.png" alt="" width="38" height="38">
+        <div><b>AETHER</b><span>Local-first AI assistant</span></div>
+      </div>
+      <div class="footer-links">
+        <a href="#setup">Setup guide</a>
+        <a href="#privacy">Privacy</a>
+        <a href="PRIVACY_POLICY_AND_TERMS.txt" target="_blank">Terms</a>
+        <a data-github-link href="https://github.com/YoussefMohamed108" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a data-support-email href="mailto:youssef.mohamed108@msa.edu.eg">Contact</a>
+      </div>
+      <p>Copyright © 2026 Youssef Mohamed. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

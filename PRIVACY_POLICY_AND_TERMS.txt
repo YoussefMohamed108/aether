@@ -1,0 +1,94 @@
+AETHER PRIVACY NOTICE AND TERMS OF USE
+Effective date: 11 August 2026
+
+IMPORTANT: The publisher must keep the contact route below reachable while
+distributing Aether. This document is a practical starter notice, not legal
+advice.
+
+Publisher: Youssef Mohamed / Aether Project
+Privacy contact: youssef.mohamed108@msa.edu.eg
+Project contact: https://github.com/YoussefMohamed108
+Copyright (c) 2026 Youssef Mohamed. All rights reserved.
+
+1. ACCEPTANCE
+By selecting “I accept the agreement” and installing or using Aether, you
+agree to these Terms and acknowledge this Privacy Notice. If you do not agree,
+do not install or use the software.
+
+2. WHAT AETHER STORES ON YOUR COMPUTER
+Aether stores its settings, optional saved memories, conversation history,
+and any files you deliberately attach in its local application folders. These
+may include your configured model names, API keys, conversation text, and
+information you ask Aether to remember. Bounded diagnostic logs may record
+errors and tool names, but Aether intentionally does not log successful tool
+arguments or results. You can clear memory, history, and attachments from
+Aether’s Control Center and can export or import a backup. Exported backups
+exclude Gemini, OpenAI, and Steam API keys; enter those keys again after restoring on
+a new computer.
+
+3. WHEN INFORMATION LEAVES YOUR COMPUTER
+Local Ollama use is intended to run on your computer. If you choose Gemini or
+OpenAI,
+web search, Steam, Epic, YouTube, or another online feature, the request and
+the information needed to perform it may be sent to that service. In
+particular, Screen Vision can send a screenshot and your question to the
+model provider you select. Those services have their own terms and privacy
+policies; review them before enabling or using them.
+
+Aether's current speech-to-text feature uses Google's online speech
+recognition service. When you use push-to-talk, wake-word voice commands, or
+the optional spoken permission confirmation, the captured voice clip is sent
+to Google for transcription even if your AI model is running locally through
+Ollama. Spoken permission confirmation is off by default and listens only
+while one permission prompt is waiting. Use typed chat and keep that option
+off if you do not want voice clips sent for online transcription.
+
+Optional activity personalization is off by default. If enabled, App-only
+mode stores foreground application names and time used. Detailed mode may
+also store filtered window titles, which can reveal websites, document names,
+and conversation subjects. Automatic sensitive-window detection is
+best-effort and cannot identify every private page. Aether does not use this
+feature to record keystrokes, screen contents, clipboard contents, or files.
+
+Activity records are stored locally with a retention period you choose. You
+can pause collection, inspect recent entries, export them, delete today, or
+delete all activity data. Local-only personalization prevents activity
+summaries from being supplied to a cloud model. If you explicitly choose
+Selected AI, a compact activity summary may be sent to Gemini or OpenAI when
+that service is your selected model; raw activity records and raw window
+titles are not sent.
+
+4. MICROPHONE, SCREEN, CLIPBOARD, AND COMPUTER ACTIONS
+Aether accesses the microphone only for voice features you enable or start.
+Screen capture, clipboard access, file access, application control, and
+system actions are available only when enabled or requested through Aether’s
+controls. You are responsible for reviewing prompts and confirmations before
+allowing actions, and for ensuring you have permission to process any other
+person’s information.
+
+Permission settings can reduce prompts for reversible routine actions or for
+tools and locations you explicitly trust. File deletion, arbitrary commands,
+shutdown or restart, security-setting changes, secret exposure, and cloud
+sharing of tracked or private information always require confirmation.
+
+5. NO SALE OR ADVERTISING TRACKING
+This Aether installer does not include advertising tracking or sell personal
+information. Network-enabled features and third-party model providers may
+process data as described in their own policies.
+
+6. YOUR RESPONSIBILITIES
+Do not use Aether for unlawful activity, to access systems or data without
+permission, or where an error could cause harm without appropriate human
+review. Keep your device, local files, and API keys secure.
+
+7. SOFTWARE PROVIDED AS IS
+To the maximum extent permitted by law, Aether is provided “as is” and “as
+available,” without warranties of any kind. The publisher is not responsible
+for losses caused by model output, automated actions, third-party services,
+or your use of the software. You should independently verify important
+information and maintain backups.
+
+8. CHANGES AND CONTACT
+The publisher may update this notice and terms with future releases. For
+privacy requests or questions, contact the address listed at the top of this
+document.
