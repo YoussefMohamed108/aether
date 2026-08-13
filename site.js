@@ -15,7 +15,7 @@
   });
 
   document.querySelectorAll("[data-version]").forEach((item) => {
-    item.textContent = config.version || "1.1.1";
+    item.textContent = config.version || "1.2.0";
   });
 
   document.querySelectorAll("[data-file-size]").forEach((item) => {
