@@ -7,7 +7,7 @@
   <meta name="description" content="Aether is a local-first AI desktop assistant for Windows with voice control, flexible model routing, privacy controls, and everyday automation.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Aether — Local-first AI assistant">
-  <meta property="og:description" content="Choose local Ollama models, Gemini, or OpenAI. Automate your desktop while keeping control of permissions and privacy.">
+  <meta property="og:description" content="Run local GGUF models directly inside Aether with LM Studio-style hardware controls—no Ollama required—or connect Gemini or OpenAI.">
   <meta property="og:image" content="/assets/aether-thumbnail.png">
   <meta name="twitter:card" content="summary_large_image">
   <title>Aether — Local-first AI assistant for Windows</title>
@@ -55,7 +55,7 @@
           <a class="button button-ghost" href="#setup">Read the setup guide</a>
         </div>
         <div class="release-line" aria-label="Release details">
-          <span>Version <b data-version>1.2.0</b></span>
+          <span>Version <b data-version>1.3.0</b></span>
           <span>Windows 10/11</span>
           <span>64-bit</span>
         </div>
@@ -147,12 +147,12 @@
 
         <div class="model-grid">
           <article class="model-card local reveal">
-            <div class="model-top"><span>LOCAL</span><b>Ollama</b></div>
-            <p>Run supported models on your own computer. Aether discovers the Ollama models you already downloaded, so you can assign different local models to different tools.</p>
+            <div class="model-top"><span>LOCAL</span><b>Built-in AI Runtime</b></div>
+            <p>Run GGUF models directly inside Aether with no Ollama required—plus LM Studio–style controls for GPU layers, Vulkan/CUDA/CPU backend, context length, Flash Attention, KV cache quantization, and VRAM auto-unload. External Ollama remains optional.</p>
             <ul class="check-list">
-              <li>No cloud model API key required</li>
-              <li>Local model choices are discoverable</li>
-              <li>Hardware needs depend on the model</li>
+              <li>No Ollama or cloud API key required</li>
+              <li>Full GPU offload, context, and KV cache controls</li>
+              <li>In-app GGUF downloads or browse local .gguf files</li>
             </ul>
           </article>
 
@@ -210,7 +210,7 @@
           <span class="step-index">03</span>
           <div>
             <h3>Pick one primary AI route</h3>
-            <p>Choose local Ollama, Gemini, or OpenAI during onboarding. Cloud choices require your own API key. You can add fallbacks and per-tool models later.</p>
+            <p>Choose Aether’s built-in local GGUF runtime (no Ollama needed), external Ollama, Gemini, or OpenAI during onboarding. Cloud choices require your own API key. You can customize GPU/CPU hardware settings and fallbacks anytime.</p>
           </div>
         </article>
         <article class="step reveal">
@@ -232,7 +232,7 @@
       <div class="hash-card reveal" id="verify">
         <div>
           <span class="mini-label">CURRENT INSTALLER · SHA-256</span>
-          <code data-installer-hash>C7CEB0A7EE7BB16630B699E9275D037F4D7F0C0A9BE2F42D2364243E780AAB52</code>
+          <code data-installer-hash>AE9FCC778488B3804EDFF9CFA4A0CA5F82BA709AD03C3E404C68801CE9EBBCFF</code>
         </div>
         <button class="copy-button" type="button" data-copy-hash>Copy hash</button>
       </div>
@@ -291,7 +291,7 @@
           <div><span>Operating system</span><b>Windows 10 or 11 · 64-bit</b></div>
           <div><span>Interface</span><b>Microsoft Edge WebView2</b><small>The installer can help install it if missing.</small></div>
           <div><span>Voice features</span><b>Working microphone + internet for transcription</b></div>
-          <div><span>Local AI</span><b>Ollama + enough RAM/VRAM for your chosen model</b><small>Model downloads can use several gigabytes.</small></div>
+          <div><span>Local AI</span><b>Built-in llama.cpp runtime + RAM/VRAM for your model</b><small>Install Vulkan, NVIDIA CUDA, or CPU runtime in-app; external Ollama is optional.</small></div>
           <div><span>Cloud AI</span><b>Gemini or OpenAI API key</b><small>Provider limits or billing may apply.</small></div>
         </div>
       </div>
@@ -306,7 +306,7 @@
       <div class="faq reveal">
         <details>
           <summary>Does Aether require an internet connection?</summary>
-          <div class="details-body"><p>Not for every task. Ollama responses and Piper speech can run locally, but web features, cloud AI, game services, and the current Google-based voice transcription require internet access.</p></div>
+          <div class="details-body"><p>Not for every task. Aether’s built-in local GGUF models (or optional Ollama) and Piper speech run offline on your PC, while web features, cloud AI, game services, and Google-based voice transcription require internet access.</p></div>
         </details>
         <details>
           <summary>Is a ChatGPT subscription enough for OpenAI mode?</summary>
@@ -336,11 +336,11 @@
         <div>
           <div class="eyebrow">Ready when you are</div>
           <h2>Make your desktop feel like yours again.</h2>
-          <p>Download Aether <span data-version>1.2.0</span> for Windows. Review the installer agreement, choose your model route, and make every permission decision your own.</p>
+          <p>Download Aether <span data-version>1.3.0</span> for Windows. Review the installer agreement, choose your model route, and make every permission decision your own.</p>
         </div>
         <div class="download-actions">
           <a class="button button-primary button-large" href="./AetherSetup.exe" data-download-link>Download AetherSetup.exe <span aria-hidden="true">↓</span></a>
-          <span>Installer size: approximately <span data-file-size>89 MB</span></span>
+          <span>Installer size: approximately <span data-file-size>85.57 MiB</span></span>
         </div>
       </div>
     </section>

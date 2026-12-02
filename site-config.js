@@ -5,13 +5,13 @@
  *   downloadUrl: "./AetherSetup.exe"
  *
  * Optional mirror — use a GitHub Release asset:
- *   downloadUrl: "https://github.com/YOUR-NAME/YOUR-REPO/releases/download/v1.2.0/AetherSetup.exe"
+ *   downloadUrl: "https://github.com/YOUR-NAME/YOUR-REPO/releases/download/v1.3.0/AetherSetup.exe"
  */
 window.AETHER_SITE_CONFIG = Object.freeze({
   downloadUrl: "./AetherSetup.exe",
-  version: "1.2.0",
-  installerSize: "85.52 MiB",
-  installerSha256: "D6213550AA378F2BEC819E50AA86263532952104A99235651E76735F403BEE5B",
+  version: "1.3.0",
+  installerSize: "85.57 MiB",
+  installerSha256: "AE9FCC778488B3804EDFF9CFA4A0CA5F82BA709AD03C3E404C68801CE9EBBCFF",
   supportEmail: "youssef.mohamed108@msa.edu.eg",
   githubUrl: "https://github.com/YoussefMohamed108"
 });
