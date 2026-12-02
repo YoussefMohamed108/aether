@@ -11,7 +11,7 @@ window.AETHER_SITE_CONFIG = Object.freeze({
   downloadUrl: "./AetherSetup.exe",
   version: "1.3.0",
   installerSize: "85.57 MiB",
-  installerSha256: "AE9FCC778488B3804EDFF9CFA4A0CA5F82BA709AD03C3E404C68801CE9EBBCFF",
+  installerSha256: "AE0E76D90377E1B198E1D7A424CCA0CF53D69D1B303931208D28F942EF957313",
   supportEmail: "youssef.mohamed108@msa.edu.eg",
   githubUrl: "https://github.com/YoussefMohamed108"
 });
