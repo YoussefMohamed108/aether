@@ -5,7 +5,7 @@ or build command.
 
 ## Recommended deployment (direct Vercel download)
 
-The optimized installer is 89.73 MB (85.57 MiB), so it fits under GitHub's
+The optimized installer is 90.14 MB (85.96 MiB), so it fits under GitHub's
 100 MiB command-line limit and Vercel Hobby's 100 MB static-source limit.
 `site-config.js` already points to `./AetherSetup.exe`, so visitors download
 the installer directly from the deployed site instead of being redirected to
@@ -59,10 +59,10 @@ Generate the fingerprint in PowerShell:
 Get-FileHash .\AetherSetup.exe -Algorithm SHA256
 ```
 
-The current website is configured for Aether 1.3.0 with SHA-256:
+The current website is configured for Aether 1.4.0 with SHA-256:
 
 ```text
-AE0E76D90377E1B198E1D7A424CCA0CF53D69D1B303931208D28F942EF957313
+3219803C0825E83207DBCBDDD105241F96171B337E8E37FB6B374E5E186F37A9
 ```
 
 ## File map

@@ -322,6 +322,7 @@ h1 span {
 .feature-card::after { position: absolute; right: -80px; bottom: -100px; width: 250px; height: 250px; border-radius: 50%; background: rgba(94,234,212,.035); filter: blur(25px); content: ""; }
 .feature-wide { min-height: 325px; grid-column: 1 / -1; display: grid; grid-template-columns: auto 1fr 290px; align-items: center; gap: 25px; }
 .feature-number { align-self: start; color: var(--cyan); font: 700 .7rem/1 var(--font-mono); letter-spacing: 1px; }
+.companion-preview { width: 100%; height: auto; filter: drop-shadow(0 12px 30px rgba(94,234,212,.12)); }
 .feature-card h3 { margin-bottom: 12px; font-size: 1.42rem; letter-spacing: -.01em; }
 .feature-card p { max-width: 700px; margin: 0; color: var(--dim); }
 .tag-list { display: flex; flex-wrap: wrap; gap: 7px; margin: 20px 0 0; padding: 0; list-style: none; }
