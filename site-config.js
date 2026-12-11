@@ -10,7 +10,7 @@
  *   downloadUrl: "https://drive.usercontent.google.com/download?id=FILE_ID&export=download&confirm=t"
  */
 window.AETHER_SITE_CONFIG = Object.freeze({
-  downloadUrl: "https://github.com/YoussefMohamed108/aether/releases/download/v1.7.0/AetherSetup.exe",
+  downloadUrl: "https://drive.usercontent.google.com/download?id=1LJcwrBgucmscucgMgBRhqyScqv7Y4qAR&export=download&confirm=t",
   version: "1.7.0",
   installerSize: "1.06 GiB",
   installerSha256: "59BBD4DC02803E7FD673B6BBC8F895FEDBB6583175BDB0205224D31876F339BF",
