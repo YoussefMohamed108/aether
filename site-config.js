@@ -1,17 +1,19 @@
 /*
  * Edit this one file before deployment.
  *
- * Same-folder installer:
- *   downloadUrl: "./AetherSetup.exe"
+ * The installer (1.14 GB since 1.6.0) is hosted outside this repository.
  *
- * Optional mirror — use a GitHub Release asset:
- *   downloadUrl: "https://github.com/YOUR-NAME/YOUR-REPO/releases/download/v1.5.0/AetherSetup.exe"
+ * GitHub Release asset:
+ *   downloadUrl: "https://github.com/YoussefMohamed108/aether/releases/download/v1.6.0/AetherSetup.exe"
+ *
+ * Google Drive ("Anyone with the link"), direct download:
+ *   downloadUrl: "https://drive.usercontent.google.com/download?id=FILE_ID&export=download&confirm=t"
  */
 window.AETHER_SITE_CONFIG = Object.freeze({
-  downloadUrl: "./AetherSetup.exe",
-  version: "1.5.0",
-  installerSize: "86.24 MiB",
-  installerSha256: "DE3B740937DFBE92C6BB3E558D5D70971C9C7A825AD4A588FDBF4ABDBF802E1D",
+  downloadUrl: "https://github.com/YoussefMohamed108/aether/releases/download/v1.6.0/AetherSetup.exe",
+  version: "1.6.0",
+  installerSize: "1.06 GiB",
+  installerSha256: "A43DE33CF9BE236BA8AB8D26EBEC5C8EAC12545FEF349EA2429410C309A8C7B6",
   supportEmail: "youssef.mohamed108@msa.edu.eg",
   githubUrl: "https://github.com/YoussefMohamed108"
 });

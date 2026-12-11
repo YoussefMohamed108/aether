@@ -3,39 +3,22 @@
 This folder is a complete static site. It needs no package manager, framework,
 or build command.
 
-## Recommended deployment (direct Vercel download)
+## Installer download (hosted outside this repository)
 
-The optimized installer is 90.43 MB (86.24 MiB), so it fits under GitHub's
-100 MiB command-line limit and Vercel Hobby's 100 MB static-source limit.
-`site-config.js` already points to `./AetherSetup.exe`, so visitors download
-the installer directly from the deployed site instead of being redirected to
-GitHub Releases.
+Since Aether 1.6.0 the installer bundles local speech recognition with the
+NVIDIA CUDA libraries, so it is 1.14 GB (1.06 GiB). That is over GitHub's
+100 MiB file limit and Vercel's static-file limit, so `AetherSetup.exe` is no
+longer kept in this repository. `downloadUrl` in `site-config.js` points to
+the hosted installer (a GitHub Release asset, or a Google Drive direct-download
+link), and the Download buttons in `index.html` use the same URL as a fallback
+when JavaScript is off.
 
-1. Create your website repository on GitHub.
-2. Upload the **contents** of this `deployment` folder to the repository.
-3. Because GitHub's browser uploader accepts only 25 MiB per file, add the
-   repository with GitHub Desktop or the Git command line instead of dragging
-   `AetherSetup.exe` into the website.
-4. Import the repository in Vercel and deploy with **Framework Preset: Other**.
-   Leave Build Command and Output Directory empty.
+For a Google Drive file shared as "Anyone with the link", use the direct form
+`https://drive.usercontent.google.com/download?id=FILE_ID&export=download&confirm=t`
+so large files skip Drive's "can't scan for viruses" page.
 
-Example Git commands after creating an empty GitHub repository:
-
-```powershell
-git init
-git add .
-git commit -m "Deploy Aether website"
-git branch -M main
-git remote add origin https://github.com/YOUR-NAME/YOUR-REPO.git
-git push -u origin main
-```
-
-## Optional GitHub Release mirror
-
-If you prefer to keep the installer out of the website repository, upload it
-as a GitHub Release asset and replace `downloadUrl` in `site-config.js` with
-the release asset URL. This is optional; the direct Vercel configuration is
-recommended for the current optimized build.
+Deploy in Vercel with **Framework Preset: Other**, leaving Build Command and
+Output Directory empty.
 
 ## Vercel root directory
 
@@ -59,10 +42,10 @@ Generate the fingerprint in PowerShell:
 Get-FileHash .\AetherSetup.exe -Algorithm SHA256
 ```
 
-The current website is configured for Aether 1.5.0 with SHA-256:
+The current website is configured for Aether 1.6.0 with SHA-256:
 
 ```text
-DE3B740937DFBE92C6BB3E558D5D70971C9C7A825AD4A588FDBF4ABDBF802E1D
+A43DE33CF9BE236BA8AB8D26EBEC5C8EAC12545FEF349EA2429410C309A8C7B6
 ```
 
 ## File map
