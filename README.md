@@ -42,10 +42,10 @@ Generate the fingerprint in PowerShell:
 Get-FileHash .\AetherSetup.exe -Algorithm SHA256
 ```
 
-The current website is configured for Aether 1.6.0 with SHA-256:
+The current website is configured for Aether 1.7.0 with SHA-256:
 
 ```text
-A43DE33CF9BE236BA8AB8D26EBEC5C8EAC12545FEF349EA2429410C309A8C7B6
+59BBD4DC02803E7FD673B6BBC8F895FEDBB6583175BDB0205224D31876F339BF
 ```
 
 ## File map
